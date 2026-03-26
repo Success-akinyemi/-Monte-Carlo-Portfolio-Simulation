@@ -20,7 +20,9 @@ st.sidebar.header("⚙️ Simulation Settings")
 
 initial_investment = st.sidebar.number_input("Initial Investment ($)", value=10000)
 
-num_assets = st.sidebar.slider("Number of Assets", 1, 5, 2)
+#num_assets = st.sidebar.slider("Number of Assets", 1, 5, 2)
+num_assets = st.sidebar.number_input("Number of Assets", value=2)
+
 simulations = st.sidebar.slider("Number of Simulations", 1000, 20000, 5000)
 time_horizon = st.sidebar.slider("Years", 1, 10, 1)
 
